@@ -16,15 +16,12 @@ set(OpenMVG_BUILD_GUI_SOFTWARES OFF CACHE BOOL "" FORCE)
 set(OpenMVG_BUILD_DOC OFF CACHE BOOL "" FORCE)
 set(OpenMVG_USE_RERUN OFF CACHE BOOL "" FORCE)
 
-# Configure bundled Eigen
-set(OpenMVG_USE_INTERNAL_EIGEN ON CACHE BOOL "" FORCE)
-set(EIGEN_DIR "${openmvg_SOURCE_DIR}/src/third_party/eigen"
-    CACHE PATH "" FORCE)
+# Use the local package configs for Eigen3 and Ceres.
+set(Eigen3_DIR "${CMAKE_CURRENT_LIST_DIR}")
+set(Ceres_DIR "${CMAKE_CURRENT_LIST_DIR}")
 
-# Configure bundled Lemon
-set(OpenMVG_USE_INTERNAL_LEMON ON CACHE BOOL "" FORCE)
-set(LEMON_DIR "${openmvg_SOURCE_DIR}/src/third_party/lemon"
-        CACHE PATH "" FORCE)
+# Use OpenMVG's bundled Lemon
+set(CMAKE_DISABLE_FIND_PACKAGE_Lemon ON)
 
 # Configure OpenMVG
 add_compile_options(-Wno-error=format-security)
