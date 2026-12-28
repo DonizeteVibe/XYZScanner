@@ -41,6 +41,8 @@ android {
 }
 
 dependencies {
+    implementation(projects.openMVG2JNI)
+
     implementation(platform(libs.androidx.compose.bom))
 
     implementation(libs.androidx.activity.compose)

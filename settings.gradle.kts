@@ -24,6 +24,8 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "XYZ Scanner"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+rootProject.name = "XYZScanner"
 include(":app")
- 
+include(":openMVG2JNI")
