@@ -14,6 +14,7 @@ add_library(
     openmvg2jni
     SHARED
     openmvg2jni.cpp
+    point_cloud.cpp
 )
 target_link_libraries(
     openmvg2jni
